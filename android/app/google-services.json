@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "378609281020",
+    "project_id": "apexcify-technologys-tasks",
+    "storage_bucket": "apexcify-technologys-tasks.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378609281020:android:831f4f65c476161951f479",
+        "android_client_info": {
+          "package_name": "com.example.apexcify_technologys_tasks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeVCVYDIV4U7qJ7SHF6QH4meBtX2p7NJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
